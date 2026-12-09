@@ -44,6 +44,21 @@ Use the built-in continuous integration in GitLab.
 
 ***
 
+An event-driven C++ simulation of how an infectious disease spreads through a population, including vaccination and virus mutation. It was built for the HPC-05 Programming Lab "Disease Simulation" at Technische Hochschule Deggendorf.
+
+Features
+Event-driven simulation of disease transmission between individuals
+Vaccination and mutation dynamics
+Simulation parameters set in a configuration file (INI format, read with INIReader)
+Results exported as CSV statistics for analysis and plotting
+Quality and tooling
+Written in C++
+75%+ unit and integration test coverage with doctest
+Packaged in a Docker container for reproducible runs
+Build and tests run automatically in GitLab CI/CD
+Build and run
+
+See the Dockerfile and .gitlab-ci.yml in this repository for the exact build, test and run steps.
 # Editing this README
 
 When you're ready to make this README your own, just edit this file and use the handy template below (or feel free to structure it however you want - this is just a starting point!). Thanks to [makeareadme.com](https://www.makeareadme.com/) for this template.
